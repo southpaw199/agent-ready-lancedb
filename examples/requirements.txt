@@ -8,4 +8,4 @@ pandas==3.0.6
 pyarrow==26.0.0
 sentence-transformers==6.2.0
 torch==2.14.1+cpu
-transformers==5.20.2
+transformers==5.25.0
